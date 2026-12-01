@@ -11,7 +11,7 @@
   "strategy_source": "Ficha CCPA baseada no Portfólio Institucional CCPA 2027",
   "positioning": "Uma escola com história, que acolhe, acompanha, ensina e cria experiências para cada trajetória.",
   "pillars": ["Tradição que gera confiança", "Acolhimento e acompanhamento próximo", "Performance com método", "Bilinguismo e visão internacional", "Formação integral e saúde mental", "Estrutura que amplia experiências", "Jornadas para diferentes rotinas", "Projetos, protagonismo e pertencimento", "Continuidade da Educação Infantil ao Ensino Médio", "Relação próxima com as famílias"],
-  "publication": {"repository": "hermes-ia-gsp/curadoria-ccpa", "pages_url": "https://hermes-ia-gsp.github.io/curadoria-ccpa/", "published": false},
+  "publication": {"repository": "hermes-ia-gsp/curadoria-ccpa", "pages_url": "https://hermes-ia-gsp.github.io/curadoria-ccpa/", "published": true, "commit": "5545bc5"},
   "recipients": {"coordinator": "danielly.oliveira@greatschools.com.br", "tico": null, "teco": null},
   "automation": {"enabled": false}
 }
