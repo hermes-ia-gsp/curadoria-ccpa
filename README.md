@@ -7,9 +7,11 @@ Estrutura isolada para curadoria de referências do Colégio CCPA, em Aracaju/SE
 - Scaffold criado em dezembro de 2026.
 - Ficha estratégica recebida em DOCX, extraída e consolidada em config/ficha-estrategica.md.
 - Dados públicos confirmados no site oficial: Educação Infantil, Fundamental anos iniciais e finais, Ensino Médio, High School, English Class, esportes e atividades complementares.
-- Destinatária do projeto: `danielly.oliveira@greatschools.com.br`.
+- Coordenação/destinatária da curadoria organizada: `danielly.oliveira@greatschools.com.br` — envio somente quando solicitado.
+- Votos via Gmail/Outlook: `teco@greatschools.com.br`.
+- Orientações via Gmail/Outlook: `tico@greatschools.com.br`.
 - Nenhuma curadoria ou envio de e-mail publicado ainda.
-- Votação fica pendente dos endereços próprios de Tico e Teco; não serão reutilizados destinatários de Santo Anjo ou Objetivo Baixada.
+- O fluxo de votação/orientação segue o padrão canônico: votos para Teco e orientações para Tico.
 
 ## Regra de isolamento
 
